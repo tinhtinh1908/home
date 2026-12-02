@@ -3,6 +3,7 @@
 export default [
   {
     date:" 1 tháng 12, 2026",
+    latest: true,
     description:" Thông báo gỡ theme Hoang Sa, Truong Sa, Light Blue, Pink Galaxy ra khỏi cửa hàng vui lòng tải các theme có sẵn.",
   },
   {
@@ -47,7 +48,6 @@ export default [
     version: "T1.0",
     date: "13 tháng 10, 2026",
     thumbnail: "assets/truongsa.webp",
-    latest: true,
     description: " Xoá giả kính, kế thừa toàn bộ bản dịch từ Snow Viet 1.1, thử nghiệm âm lịch"
   },
   
@@ -56,7 +56,6 @@ export default [
     version: "H1.0",
     date: "13 tháng 10, 2026",
     thumbnail: "assets/hoangsa.webp",
-    latest: true,
     description: " Xoá giả kính, kế thừa toàn bộ bản dịch từ Snow Viet 1.1"
   },
   
