@@ -2,6 +2,10 @@
 // Mỗi bản hiện có một nội dung: sửa trực tiếp title, description, color.
 export default [
   {
+    date:" 1 tháng 12, 2026",
+    description:" Thông báo gỡ theme Hoang Sa, Truong Sa, Light Blue, Pink Galaxy ra khỏi cửa hàng vui lòng tải các theme có sẵn.",
+  },
+  {
     date: "12 tháng 11, 2026",
     description: "Việt hóa OS4 chính thức .... Sắp ra mắt."
   },
