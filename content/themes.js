@@ -17,6 +17,10 @@ export default [
     name: "Viethoa",
     support: "HyperOS 2(Sắp ra mắt)",
     },
+    {
+    name: "MTZ Việt Hóa",
+    downloadUrl: "https://www.mediafire.com/file/bklbr6he66gyelv/Viet-hoa-Duo.mtz/file",
+    },
         
 
   {
